@@ -1,0 +1,13 @@
+__pycache__
+.vscode
+kb_output
+kb_with_summary
+kb_with_summary_dict
+config.toml
+db_for_memory.db
+*.csv
+*.xlsx
+log.txt
+wikibaike_passage_sub.txt
+wikibaike_passage.txt
+*.zip
